@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unigrace | Lingerie and swimwear manufacturing, Gurao, Shantou</title>
+<meta name="description" content="Shantou Unigrace Manufacturing Ltd. OEM and ODM lingerie, swimwear, nursing bras and sports bras. Band 28 to 52, cup A to K, XS to 6XL. Established 2000 in Gurao, Shantou, Guangdong.">
+<link rel="canonical" href="https://www.unigrace.cn/">
+<style>
+:root {
+  --mesh:#DEDBE0;
+  --paper:#F2F0F3;
+  --ink:#1B181D;
+  --steel:#565260;
+  --claret:#9E1F46;
+  --rule:rgba(27,24,29,.16);
+  --rule-lt:rgba(242,240,243,.22);
+  --display:"Helvetica Neue","Arial Narrow","Liberation Sans Narrow",system-ui,sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+}
+*,*::before,*::after { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+body {
+  margin:0; background:var(--mesh); color:var(--ink);
+  font-family:var(--body); font-size:17px; line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3 { margin:0; font-family:var(--display); font-weight:700;
+  text-transform:uppercase; letter-spacing:-.02em; line-height:.92;
+  font-stretch:87.5%; }
+p { margin:0; }
+a { color:inherit; }
+:focus-visible { outline:2px solid var(--claret); outline-offset:3px; }
+
+.wrap { width:min(1200px,100% - 2.5rem); margin-inline:auto; }
+.band { padding:clamp(3.5rem,8vw,7rem) 0; }
+.eyebrow { font-family:var(--mono); font-size:.68rem; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--steel); }
+
+/* ---- top bar ---- */
+.bar { position:sticky; top:0; z-index:20; background:var(--mesh);
+  border-bottom:1px solid var(--rule); }
+.bar-in { display:flex; align-items:baseline; gap:1.25rem;
+  padding:.85rem 0; }
+.bar-mark { font-family:var(--display); font-weight:700; font-size:1.05rem;
+  letter-spacing:.22em; text-transform:uppercase; }
+.bar-sub { font-family:var(--mono); font-size:.66rem; color:var(--steel);
+  letter-spacing:.08em; }
+.bar-nav { margin-left:auto; display:flex; gap:1.4rem;
+  font-family:var(--mono); font-size:.7rem; letter-spacing:.1em;
+  text-transform:uppercase; }
+.bar-nav a { text-decoration:none; color:var(--steel); }
+.bar-nav a:hover { color:var(--claret); }
+
+/* ---- hero ---- */
+.hero { padding-top:clamp(3rem,7vw,6rem); padding-bottom:clamp(2rem,5vw,4rem); }
+.hero-grid { display:grid; gap:clamp(2.5rem,5vw,4.5rem);
+  grid-template-columns:1fr; align-items:start; }
+.hero-copy { padding-top:clamp(1rem,2.4vw,1.6rem); }
+@media (min-width:900px) { .hero-grid { grid-template-columns:1.05fr .95fr; } }
+.hero h1 { font-size:clamp(3.1rem,11.5vw,8.2rem); margin:.7rem 0 0; }
+.hero h1 em { font-style:normal; color:var(--claret); }
+.hero-lede { max-width:36ch; margin-top:1.6rem; font-size:1.06rem;
+  color:var(--ink); }
+.hero-meta { margin-top:1.5rem; font-family:var(--mono); font-size:.72rem;
+  letter-spacing:.09em; text-transform:uppercase; color:var(--steel); }
+
+/* ---- size matrix ---- */
+.mx { background:var(--paper); border:1px solid var(--rule);
+  padding:clamp(1rem,2.4vw,1.6rem); }
+.mx-label { display:flex; justify-content:space-between; gap:1rem;
+  font-family:var(--mono); font-size:.68rem; letter-spacing:.12em;
+  text-transform:uppercase; color:var(--steel); margin-bottom:.9rem; }
+.mx-plot { --g:clamp(2px,.5vw,5px); display:grid;
+  grid-template-columns:1.9rem 1fr; grid-template-rows:auto 1fr; }
+.mx-cups { display:grid; grid-template-columns:repeat(11,1fr); gap:var(--g);
+  border-bottom:6px solid var(--claret); padding-bottom:.45rem;
+  margin-bottom:.5rem; }
+.mx-bands { display:grid; grid-template-rows:repeat(13,1fr); gap:var(--g);
+  border-right:6px solid var(--claret); padding-right:.5rem;
+  margin-right:.5rem; }
+.mx-field { display:grid; grid-template-columns:repeat(11,1fr); gap:var(--g); }
+.mx-head,.mx-side { font-family:var(--mono); font-size:.6rem;
+  color:var(--steel); display:flex; align-items:center;
+  justify-content:center; letter-spacing:.04em; }
+.mx-side { justify-content:flex-end; }
+.mx-head--end,.mx-side--end { color:var(--claret); }
+.mx-node { aspect-ratio:1; border:1px solid rgba(27,24,29,.10);
+  border-radius:1px; animation:pop .45s ease-out both;
+  animation-delay:var(--d); }
+.mx-node--corner { background:var(--claret); border-color:var(--claret); }
+@keyframes pop { from { opacity:0; transform:scale(.4); }
+  to { opacity:1; transform:scale(1); } }
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  .mx-node { animation:none; }
+}
+.mx-foot { margin-top:1rem; padding-top:.9rem; border-top:1px solid var(--rule);
+  font-family:var(--mono); font-size:.66rem; letter-spacing:.05em;
+  color:var(--steel); display:flex; flex-wrap:wrap; gap:.4rem 1.4rem; }
+.mx-foot b { color:var(--claret); font-weight:400; }
+
+/* ---- figures band ---- */
+.figs { background:var(--ink); color:var(--paper); }
+.figs-in { display:grid; grid-template-columns:repeat(2,1fr);
+  gap:clamp(1.8rem,4vw,2.5rem); }
+@media (min-width:820px) { .figs-in { grid-template-columns:repeat(4,1fr); } }
+.fig-v { font-family:var(--display); font-weight:700; font-stretch:87.5%;
+  font-size:clamp(2.2rem,5.4vw,3.6rem); line-height:1; color:#EB99B2;
+  letter-spacing:-.02em; }
+.fig-k { font-family:var(--mono); font-size:.66rem; letter-spacing:.13em;
+  text-transform:uppercase; color:rgba(242,240,243,.78); margin-top:.7rem;
+  padding-top:.7rem; border-top:1px solid var(--rule-lt); }
+
+/* ---- range ---- */
+.sec-head { display:flex; align-items:baseline; gap:1.2rem;
+  border-top:1px solid var(--rule); padding-top:1rem; margin-bottom:2.6rem; }
+.sec-head h2 { font-size:clamp(1.5rem,3.4vw,2.2rem); }
+.rg-list { list-style:none; margin:0; padding:0; display:flex;
+  flex-wrap:wrap; border-top:1px solid var(--rule); }
+.rg-item { flex:1 1 100%; display:flex; align-items:baseline; gap:1rem;
+  padding:.95rem .2rem; border-bottom:1px solid var(--rule); }
+@media (min-width:700px) { .rg-item { flex-basis:46%; } }
+@media (min-width:1050px) { .rg-item { flex-basis:30%; } }
+.rg-num { font-family:var(--mono); font-size:.66rem; color:var(--steel);
+  letter-spacing:.06em; }
+.rg-name { font-size:1.02rem; }
+
+/* ---- capabilities ---- */
+.cap-list { list-style:none; margin:0; padding:0; display:grid; gap:0;
+  grid-template-columns:1fr; }
+@media (min-width:820px) { .cap-list { grid-template-columns:1fr 1fr; } }
+.cap-item { padding:1.5rem 0; border-top:1px solid var(--rule); }
+@media (min-width:820px) {
+  .cap-item:nth-child(odd) { padding-right:3rem; }
+  .cap-item:nth-child(even) { padding-left:3rem;
+    border-left:1px solid var(--rule); }
+}
+.cap-k { font-family:var(--mono); font-size:.64rem; letter-spacing:.13em;
+  text-transform:uppercase; color:var(--claret); }
+.cap-t { margin-top:.6rem; font-size:1.02rem; max-width:44ch; }
+
+/* ---- slot ---- */
+.band--tight { padding-bottom:clamp(2rem,4.5vw,4rem); }
+.slot { border:1px dashed var(--rule); background:rgba(242,240,243,.5);
+  aspect-ratio:16/7; display:flex; align-items:center; justify-content:center;
+  text-align:center; padding:1.5rem; }
+.slot span { font-family:var(--mono); font-size:.66rem; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--steel); max-width:34ch; line-height:1.9; }
+
+/* ---- markets ---- */
+.mk { display:grid; gap:2.5rem; grid-template-columns:1fr; }
+@media (min-width:820px) { .mk { grid-template-columns:1fr 1fr; } }
+.mk-rows { border-top:1px solid var(--rule); }
+.mk-row { display:flex; justify-content:space-between; align-items:baseline;
+  gap:1rem; padding:1.1rem 0; border-bottom:1px solid var(--rule); }
+.mk-row b { font-family:var(--display); font-weight:700; font-stretch:87.5%;
+  text-transform:uppercase; letter-spacing:.01em; font-size:1.35rem; }
+.mk-row span { font-family:var(--mono); font-size:.66rem; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--steel); }
+
+/* ---- contact ---- */
+.ct { background:var(--ink); color:var(--paper); }
+.ct h2 { font-size:clamp(2.2rem,6.5vw,4.4rem); }
+.ct-grid { display:grid; gap:2.5rem; grid-template-columns:1fr;
+  margin-top:2.8rem; }
+@media (min-width:820px) { .ct-grid { grid-template-columns:1fr 1fr 1fr; } }
+.ct-k { font-family:var(--mono); font-size:.64rem; letter-spacing:.14em;
+  text-transform:uppercase; color:rgba(242,240,243,.78);
+  padding-bottom:.7rem; border-bottom:1px solid var(--rule-lt);
+  margin-bottom:.9rem; }
+.ct-v { font-size:1.05rem; line-height:1.6; }
+.ct-v a { color:#EB99B2; text-decoration:none; border-bottom:1px solid
+  rgba(235,153,178,.45); }
+.ct-v a:hover { border-bottom-color:#EB99B2; }
+
+.foot { background:var(--ink); color:rgba(242,240,243,.7);
+  border-top:1px solid var(--rule-lt); padding:1.6rem 0 2.2rem;
+  font-family:var(--mono); font-size:.64rem; letter-spacing:.08em; }
+.foot-in { display:flex; flex-wrap:wrap; gap:.6rem 2rem;
+  justify-content:space-between; }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <span class="bar-mark">Unigrace</span>
+    <span class="bar-sub">Shantou Unigrace Manufacturing Ltd.</span>
+    <nav class="bar-nav">
+      <a href="#range">Range</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="wrap hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">OEM and ODM · Gurao, Shantou · Established 2000</p>
+      <h1>We grade<br>to <em>52K</em>.</h1>
+      <p class="hero-lede">Lingerie, swimwear, nursing bras and sports bras.
+        Supplying Europe, North America and China.</p>
+      <p class="hero-meta">Band 28&ndash;52 · Cup A&ndash;K · XS&ndash;6XL</p>
+    </div>
+
+    <div class="mx">
+      <div class="mx-label"><span>Size range, bra</span><span>Band × cup</span></div>
+      <div class="mx-plot" role="img"
+        aria-label="Size range chart. Band axis 28 to 52, cup axis A to K. Largest stated size 52K.">
+        <div class="mx-corner" aria-hidden="true"></div>
+<div class="mx-cups"><div class="mx-head">A</div><div class="mx-head">B</div><div class="mx-head">C</div><div class="mx-head">D</div><div class="mx-head">E</div><div class="mx-head">F</div><div class="mx-head">G</div><div class="mx-head">H</div><div class="mx-head">I</div><div class="mx-head">J</div><div class="mx-head mx-head--end">K</div></div>
+<div class="mx-bands"><div class="mx-side">28</div><div class="mx-side">30</div><div class="mx-side">32</div><div class="mx-side">34</div><div class="mx-side">36</div><div class="mx-side">38</div><div class="mx-side">40</div><div class="mx-side">42</div><div class="mx-side">44</div><div class="mx-side">46</div><div class="mx-side">48</div><div class="mx-side">50</div><div class="mx-side mx-side--end">52</div></div>
+<div class="mx-field"><div class="mx-node" style="--d:0ms"></div><div class="mx-node" style="--d:22ms"></div><div class="mx-node" style="--d:44ms"></div><div class="mx-node" style="--d:66ms"></div><div class="mx-node" style="--d:88ms"></div><div class="mx-node" style="--d:110ms"></div><div class="mx-node" style="--d:132ms"></div><div class="mx-node" style="--d:154ms"></div><div class="mx-node" style="--d:176ms"></div><div class="mx-node" style="--d:198ms"></div><div class="mx-node" style="--d:220ms"></div><div class="mx-node" style="--d:22ms"></div><div class="mx-node" style="--d:44ms"></div><div class="mx-node" style="--d:66ms"></div><div class="mx-node" style="--d:88ms"></div><div class="mx-node" style="--d:110ms"></div><div class="mx-node" style="--d:132ms"></div><div class="mx-node" style="--d:154ms"></div><div class="mx-node" style="--d:176ms"></div><div class="mx-node" style="--d:198ms"></div><div class="mx-node" style="--d:220ms"></div><div class="mx-node" style="--d:242ms"></div><div class="mx-node" style="--d:44ms"></div><div class="mx-node" style="--d:66ms"></div><div class="mx-node" style="--d:88ms"></div><div class="mx-node" style="--d:110ms"></div><div class="mx-node" style="--d:132ms"></div><div class="mx-node" style="--d:154ms"></div><div class="mx-node" style="--d:176ms"></div><div class="mx-node" style="--d:198ms"></div><div class="mx-node" style="--d:220ms"></div><div class="mx-node" style="--d:242ms"></div><div class="mx-node" style="--d:264ms"></div><div class="mx-node" style="--d:66ms"></div><div class="mx-node" style="--d:88ms"></div><div class="mx-node" style="--d:110ms"></div><div class="mx-node" style="--d:132ms"></div><div class="mx-node" style="--d:154ms"></div><div class="mx-node" style="--d:176ms"></div><div class="mx-node" style="--d:198ms"></div><div class="mx-node" style="--d:220ms"></div><div class="mx-node" style="--d:242ms"></div><div class="mx-node" style="--d:264ms"></div><div class="mx-node" style="--d:286ms"></div><div class="mx-node" style="--d:88ms"></div><div class="mx-node" style="--d:110ms"></div><div class="mx-node" style="--d:132ms"></div><div class="mx-node" style="--d:154ms"></div><div class="mx-node" style="--d:176ms"></div><div class="mx-node" style="--d:198ms"></div><div class="mx-node" style="--d:220ms"></div><div class="mx-node" style="--d:242ms"></div><div class="mx-node" style="--d:264ms"></div><div class="mx-node" style="--d:286ms"></div><div class="mx-node" style="--d:308ms"></div><div class="mx-node" style="--d:110ms"></div><div class="mx-node" style="--d:132ms"></div><div class="mx-node" style="--d:154ms"></div><div class="mx-node" style="--d:176ms"></div><div class="mx-node" style="--d:198ms"></div><div class="mx-node" style="--d:220ms"></div><div class="mx-node" style="--d:242ms"></div><div class="mx-node" style="--d:264ms"></div><div class="mx-node" style="--d:286ms"></div><div class="mx-node" style="--d:308ms"></div><div class="mx-node" style="--d:330ms"></div><div class="mx-node" style="--d:132ms"></div><div class="mx-node" style="--d:154ms"></div><div class="mx-node" style="--d:176ms"></div><div class="mx-node" style="--d:198ms"></div><div class="mx-node" style="--d:220ms"></div><div class="mx-node" style="--d:242ms"></div><div class="mx-node" style="--d:264ms"></div><div class="mx-node" style="--d:286ms"></div><div class="mx-node" style="--d:308ms"></div><div class="mx-node" style="--d:330ms"></div><div class="mx-node" style="--d:352ms"></div><div class="mx-node" style="--d:154ms"></div><div class="mx-node" style="--d:176ms"></div><div class="mx-node" style="--d:198ms"></div><div class="mx-node" style="--d:220ms"></div><div class="mx-node" style="--d:242ms"></div><div class="mx-node" style="--d:264ms"></div><div class="mx-node" style="--d:286ms"></div><div class="mx-node" style="--d:308ms"></div><div class="mx-node" style="--d:330ms"></div><div class="mx-node" style="--d:352ms"></div><div class="mx-node" style="--d:374ms"></div><div class="mx-node" style="--d:176ms"></div><div class="mx-node" style="--d:198ms"></div><div class="mx-node" style="--d:220ms"></div><div class="mx-node" style="--d:242ms"></div><div class="mx-node" style="--d:264ms"></div><div class="mx-node" style="--d:286ms"></div><div class="mx-node" style="--d:308ms"></div><div class="mx-node" style="--d:330ms"></div><div class="mx-node" style="--d:352ms"></div><div class="mx-node" style="--d:374ms"></div><div class="mx-node" style="--d:396ms"></div><div class="mx-node" style="--d:198ms"></div><div class="mx-node" style="--d:220ms"></div><div class="mx-node" style="--d:242ms"></div><div class="mx-node" style="--d:264ms"></div><div class="mx-node" style="--d:286ms"></div><div class="mx-node" style="--d:308ms"></div><div class="mx-node" style="--d:330ms"></div><div class="mx-node" style="--d:352ms"></div><div class="mx-node" style="--d:374ms"></div><div class="mx-node" style="--d:396ms"></div><div class="mx-node" style="--d:418ms"></div><div class="mx-node" style="--d:220ms"></div><div class="mx-node" style="--d:242ms"></div><div class="mx-node" style="--d:264ms"></div><div class="mx-node" style="--d:286ms"></div><div class="mx-node" style="--d:308ms"></div><div class="mx-node" style="--d:330ms"></div><div class="mx-node" style="--d:352ms"></div><div class="mx-node" style="--d:374ms"></div><div class="mx-node" style="--d:396ms"></div><div class="mx-node" style="--d:418ms"></div><div class="mx-node" style="--d:440ms"></div><div class="mx-node" style="--d:242ms"></div><div class="mx-node" style="--d:264ms"></div><div class="mx-node" style="--d:286ms"></div><div class="mx-node" style="--d:308ms"></div><div class="mx-node" style="--d:330ms"></div><div class="mx-node" style="--d:352ms"></div><div class="mx-node" style="--d:374ms"></div><div class="mx-node" style="--d:396ms"></div><div class="mx-node" style="--d:418ms"></div><div class="mx-node" style="--d:440ms"></div><div class="mx-node" style="--d:462ms"></div><div class="mx-node" style="--d:264ms"></div><div class="mx-node" style="--d:286ms"></div><div class="mx-node" style="--d:308ms"></div><div class="mx-node" style="--d:330ms"></div><div class="mx-node" style="--d:352ms"></div><div class="mx-node" style="--d:374ms"></div><div class="mx-node" style="--d:396ms"></div><div class="mx-node" style="--d:418ms"></div><div class="mx-node" style="--d:440ms"></div><div class="mx-node" style="--d:462ms"></div><div class="mx-node mx-node--corner" style="--d:484ms"></div></div>
+      </div>
+      <div class="mx-foot">
+        <span>Bands 28&ndash;52</span><span>Cups A&ndash;K</span><span>Up to <b>52K</b></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="figs">
+  <div class="wrap band figs-in">
+    <div><div class="fig-v">3,000,000+</div><div class="fig-k">Units a year</div></div>
+    <div><div class="fig-v">20,000+ m²</div><div class="fig-k">Production facility</div></div>
+    <div><div class="fig-v">150+</div><div class="fig-k">Employees</div></div>
+    <div><div class="fig-v">2000</div><div class="fig-k">Year established</div></div>
+  </div>
+</section>
+
+<section class="wrap band band--tight" id="range">
+  <div class="sec-head">
+    <span class="eyebrow">01</span>
+    <h2>What we make</h2>
+  </div>
+  <ul class="rg-list">
+    <li class="rg-item"><span class="rg-num">01</span><span class="rg-name">Unlined bras</span></li>
+        <li class="rg-item"><span class="rg-num">02</span><span class="rg-name">Longline bras</span></li>
+        <li class="rg-item"><span class="rg-num">03</span><span class="rg-name">T-shirt bras</span></li>
+        <li class="rg-item"><span class="rg-num">04</span><span class="rg-name">Sports bras</span></li>
+        <li class="rg-item"><span class="rg-num">05</span><span class="rg-name">Cut and sewn bras</span></li>
+        <li class="rg-item"><span class="rg-num">06</span><span class="rg-name">Strapless bras</span></li>
+        <li class="rg-item"><span class="rg-num">07</span><span class="rg-name">Y-back front closure</span></li>
+        <li class="rg-item"><span class="rg-num">08</span><span class="rg-name">Nursing bras</span></li>
+        <li class="rg-item"><span class="rg-num">09</span><span class="rg-name">Bralettes</span></li>
+        <li class="rg-item"><span class="rg-num">10</span><span class="rg-name">Bustiers</span></li>
+        <li class="rg-item"><span class="rg-num">11</span><span class="rg-name">Babydolls</span></li>
+        <li class="rg-item"><span class="rg-num">12</span><span class="rg-name">Bottoms</span></li>
+        <li class="rg-item"><span class="rg-num">13</span><span class="rg-name">Swimwear</span></li>
+  </ul>
+</section>
+
+<section class="wrap band" id="capabilities">
+  <div class="sec-head">
+    <span class="eyebrow">02</span>
+    <h2>Capabilities</h2>
+  </div>
+  <ul class="cap-list">
+    <li class="cap-item">
+      <div class="cap-k">Grading</div>
+      <p class="cap-t">Regular and plus size in the same factory. Band 28 to 52,
+        cup A to K, and XS to 6XL.</p>
+    </li>
+    <li class="cap-item">
+      <div class="cap-k">Development</div>
+      <p class="cap-t">Product development and sample making. Fitting and
+        technical support on regular and plus size.</p>
+    </li>
+    <li class="cap-item">
+      <div class="cap-k">In house</div>
+      <p class="cap-t">Design, research and development, manufacturing and
+        marketing under one company.</p>
+    </li>
+    <li class="cap-item">
+      <div class="cap-k">Order size</div>
+      <p class="cap-t">Small and large purchase orders. Every order goes through
+        a quality control process.</p>
+    </li>
+  </ul>
+
+  <div class="slot" style="margin-top:3rem">
+    <span>Photograph — production floor, Gurao<br>1600 × 700</span>
+  </div>
+</section>
+
+<section class="wrap band">
+  <div class="sec-head">
+    <span class="eyebrow">03</span>
+    <h2>Where the work goes</h2>
+  </div>
+  <div class="mk">
+    <div class="mk-rows">
+      <div class="mk-row"><b>Europe</b><span>Export</span></div>
+      <div class="mk-row"><b>North America</b><span>Export</span></div>
+      <div class="mk-row"><b>China</b><span>Domestic</span></div>
+    </div>
+    <div>
+      <p>Gurao Town in Shantou is known as Lingerie Town. A coastal location
+        with convenient transport for export. Clients in Europe, North America
+        and the domestic market in China, on long-term partnerships.</p>
+      <div class="slot" style="margin-top:2rem;aspect-ratio:4/3">
+        <span>Photograph — sample room or<br>finished garment<br>1200 × 900</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<section class="ct" id="contact">
+  <div class="wrap band">
+    <h2>Start a program</h2>
+    <div class="ct-grid">
+      <div>
+        <div class="ct-k">Email</div>
+        <p class="ct-v"><a href="mailto:info@unigrace.cn">info@unigrace.cn</a></p>
+      </div>
+      <div>
+        <div class="ct-k">WeChat</div>
+        <p class="ct-v">Unigrace2002</p>
+      </div>
+      <div>
+        <div class="ct-k">Factory</div>
+        <p class="ct-v">No. 95 Guhua Road, Gurao,<br>Chaoyan Shantou,
+          Guangdong,<br>China 515159</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>Shantou Unigrace Manufacturing Ltd.</span>
+    <span>OEM · ODM · Lingerie and swimwear</span>
+    <span>© 2026 Unigrace</span>
+  </div>
+</footer>
+
+</body>
+</html>
